@@ -1,0 +1,58 @@
+{
+  "dataset": {
+    "raw_rows": 426880,
+    "after_price_filter": 384590,
+    "after_null_drop": 225301,
+    "price_min": 500.0,
+    "price_max": 150000.0,
+    "price_mean": 18448.37,
+    "price_median": 15590.0,
+    "price_std": 13454.64,
+    "train_size": 180240,
+    "test_size": 45061,
+    "features_used": [
+      "vehicle_age",
+      "odometer",
+      "manufacturer",
+      "model",
+      "condition",
+      "transmission"
+    ]
+  },
+  "models": {
+    "LinearRegression": {
+      "rmse": 11164.53,
+      "r2": 0.302211,
+      "train_time_s": 0.0
+    },
+    "RandomForest": {
+      "rmse": 4363.38,
+      "r2": 0.893417,
+      "train_time_s": 2.7
+    },
+    "XGBoost": {
+      "rmse": 5531.63,
+      "r2": 0.828703,
+      "train_time_s": 3.1
+    }
+  },
+  "best_model": "RandomForest",
+  "best_rmse": 4363.38,
+  "best_r2": 0.893417,
+  "top_8_features_score": {
+    "odometer": 41.9864,
+    "model": 25.0423,
+    "vehicle_age": 20.1862,
+    "manufacturer": 8.4416,
+    "condition": 2.3714,
+    "transmission": 1.9721
+  },
+  "top_8_features_normalized": {
+    "odometer": 41.99,
+    "model": 25.04,
+    "vehicle_age": 20.19,
+    "manufacturer": 8.44,
+    "condition": 2.37,
+    "transmission": 1.97
+  }
+}
